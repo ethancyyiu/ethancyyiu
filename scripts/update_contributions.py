@@ -35,11 +35,6 @@ def query_github(owner):
         return json.load(response)
 
 
-def markdown_text(value):
-    value = html.escape(" ".join(value.split()), quote=False)
-    return re.sub(r'([\\`*_{}\[\]()!|~])', r'\\\1', value).replace("@", "&#64;")
-
-
 def format_feed(payload, owner):
     if payload["incomplete_results"]:
         raise ValueError("GitHub returned incomplete results. The README was preserved.")
@@ -56,12 +51,13 @@ def format_feed(payload, owner):
         if org.casefold() == owner.casefold():
             continue
         merged = datetime.fromisoformat(merged_at)
-        label = markdown_text(f"{org}/{repo}#{number}")
-        title = markdown_text(item["title"])
-        pulls[url] = (merged, f"- {merged:%Y-%m-%d} · [{label}]({url}) · {title}")
-    if not pulls:
-        return "_No public merged pull requests to external repositories yet._"
-    return "\n".join(line for _, line in sorted(pulls.values(), reverse=True)[:LIMIT])
+        label = html.escape(f"{org}/{repo}#{number}")
+        title = html.escape(" ".join(item["title"].split())).replace("@", "&#64;")
+        pulls[url] = (merged, f'<a href="{url}">{label}</a> · {title}')
+    lines = [line for _, line in sorted(pulls.values(), reverse=True)[:LIMIT]]
+    if not lines:
+        lines = ["No public merged pull requests to external repositories yet."]
+    return '<p align="center">' + "<br>\n".join(lines) + "</p>"
 
 
 def replace_feed(readme, feed):
