@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 398 54" role="img" aria-label="Python, JavaScript, React, PostgreSQL, GitHub Actions">
+  <rect x=".5" y=".5" width="397" height="53" rx="12" fill="#172923" stroke="#66887a"/>
+  <g font-family="system-ui,sans-serif" font-size="9.5" fill="#f0f8f5" text-anchor="middle">
+    <text x="40" y="44">Python</text><text x="111" y="44">JavaScript</text>
+    <text x="182" y="44">React</text><text x="261" y="44">PostgreSQL</text><text x="349" y="44">GitHub Actions</text>
+  </g>
+  <g transform="translate(28 7)">
+    <path fill="#83b8e7" d="M5 6V4a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H8v4H4a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h8V5H5z"/>
+    <path fill="#ffe17c" d="M19 18v2a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3h8V7h4a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-8v1h7z"/>
+    <circle cx="8" cy="4" r="1" fill="#172923"/><circle cx="16" cy="20" r="1" fill="#172923"/>
+  </g>
+  <g transform="translate(100 8)">
+    <rect width="22" height="22" rx="3" fill="#ffe17c"/>
+    <text x="20" y="18" text-anchor="end" fill="#172923" font-size="11" font-weight="700" font-family="system-ui,sans-serif">JS</text>
+  </g>
+  <g transform="translate(182 19)" stroke="#91e6ee" fill="none">
+    <ellipse rx="12" ry="4.5"/><ellipse rx="12" ry="4.5" transform="rotate(60)"/>
+    <ellipse rx="12" ry="4.5" transform="rotate(120)"/><circle r="2" fill="#91e6ee"/>
+  </g>
+  <g transform="translate(251 8)" fill="none" stroke="#9abfe5" stroke-width="1.5">
+    <ellipse cx="10" cy="4" rx="9" ry="3.5"/><path d="M1 4v14c0 5 18 5 18 0V4M1 11c0 5 18 5 18 0M1 15c0 5 18 5 18 0"/>
+  </g>
+  <g transform="translate(337 7)" fill="none" stroke="#a1f0ce" stroke-width="1.5">
+    <circle cx="5" cy="5" r="3.5"/><circle cx="19" cy="5" r="3.5"/><circle cx="19" cy="18" r="3.5"/>
+    <path d="M5 8.5v6a3.5 3.5 0 0 0 3.5 3.5h7M8.5 5h7"/>
+  </g>
+</svg>
