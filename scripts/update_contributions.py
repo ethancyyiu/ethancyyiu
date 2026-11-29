@@ -57,7 +57,7 @@ def format_feed(payload, owner):
     lines = [line for _, line in sorted(pulls.values(), reverse=True)[:LIMIT]]
     if not lines:
         lines = ["No public merged pull requests to external repositories yet."]
-    return '<p align="center">' + "<br>\n".join(lines) + "</p>"
+    return '<p>' + "<br>\n".join(lines) + "</p>"
 
 
 def replace_feed(readme, feed):
