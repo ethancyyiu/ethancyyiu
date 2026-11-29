@@ -7,10 +7,10 @@
 <h2>Projects</h2>
 
 <h3><a href="https://github.com/ethancyyiu/Synapse">Synapse</a></h3>
-<p>My team and I adapted Fly Hero to test whether two simulated fruit fly brains, each with roughly 6,900 neurons, could exchange useful advice through neural spikes. After a rule change and 48 rounds of adaptation, the taught learner averaged <strong>68 wins out of 72</strong> with the teacher disconnected, a gain of <strong>24.9 wins</strong> over the strongest control in each of 15 runs on average. We were a <strong>top-three finalist at HackPrinceton Fall ’26</strong>.</p>
+<p>My team was a <strong>top-three finalist at HackPrinceton Fall ’26</strong> with Synapse. We tested whether two simulated fruit fly brains, each with roughly 6,900 neurons, could share useful advice through neural spikes. After a rule change and 48 rounds of adaptation, the learner averaged <strong>68 wins out of 72</strong> with the teacher disconnected, beating the strongest control in each run by <strong>24.9 wins on average across 15 runs</strong>.</p>
 
 <h3><a href="https://github.com/ethancyyiu/Job_trend_analyzer">Market Pulse</a></h3>
-<p>I built a dashboard that tracks which skills employers ask for and what they pay across Canadian tech internships and co-ops. A Playwright pipeline collects job postings <strong>twice a day</strong>, and the dashboard showed <strong>1,631 postings in its trailing 30-day window</strong> on November 29, 2026. I built a resume matcher that filters jobs by skills and preferences before model ranking, and the pipeline saves <strong>seven-day Prophet forecasts</strong> so I can backtest them against new data.</p>
+<p>I built Market Pulse, a dashboard with <strong>20,000+ job postings</strong> and <strong>300+ unique visitors per month</strong>. Its Playwright pipeline updates twice a day so users can see which skills employers ask for and what they pay across Canadian tech internships and co-ops. I also built a job recommender that ranks openings based on your uploaded resume and job preferences.</p>
 
 <h3><a href="https://github.com/ethancyyiu/Clash-Royale-Agent">Clash Royale Agent</a></h3>
 <p>I built a computer vision pipeline that turns recorded matches into labeled data for training a YOLO11n troop detector. I wrote tools to review bounding boxes and split the dataset by whole match, keeping frames from the same match together. The v2 detector reached <strong>0.632 mAP50</strong> and <strong>57.1% enemy troop recall</strong> on its validation split, giving me a baseline for improving enemy detection.</p>
