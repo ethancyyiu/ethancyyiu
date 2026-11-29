@@ -1,33 +1,5 @@
 <h1>Hi there 👋</h1>
 
-<p>I’m Ethan, a Data Science student at the University of Waterloo. I built Market Pulse because I wanted to see which skills actually show up in Canadian tech internships. Lately I’ve been training a model to spot troops in Clash Royale and testing whether simulated fruit fly brains can learn from each other.</p>
-
-<p><a href="https://www.linkedin.com/in/ethan-yiu-74668b315">LinkedIn</a> · <a href="https://devpost.com/ethan-cy-yiu">Devpost</a> · <a href="mailto:ethan.cy.yiu@gmail.com">ethan.cy.yiu@gmail.com</a></p>
-
-<h2>Projects</h2>
-
-<h3><a href="https://github.com/ethancyyiu/Synapse">Synapse</a></h3>
-<p>My team was a <strong>top-three finalist at HackPrinceton Fall ’26</strong> with Synapse. We tested whether two simulated fruit fly brains, each with roughly 6,900 neurons, could share useful advice through neural spikes. After a rule change and 48 rounds of adaptation, the learner averaged <strong>68 wins out of 72</strong> with the teacher disconnected, beating the strongest control in each run by <strong>24.9 wins on average across 15 runs</strong>.</p>
-
-<h3><a href="https://github.com/ethancyyiu/Job_trend_analyzer">Market Pulse</a></h3>
-<p>I built Market Pulse, a dashboard with <strong>20,000+ job postings</strong> and <strong>300+ unique visitors per month</strong>. Its Playwright pipeline updates twice a day so users can see which skills employers ask for and what they pay across Canadian tech internships and co-ops. I also built a job recommender that ranks openings based on your uploaded resume and job preferences.</p>
-
-<h3><a href="https://github.com/ethancyyiu/Clash-Royale-Agent">Clash Royale Agent</a></h3>
-<p>I built a computer vision pipeline that turns recorded matches into labeled data for training a YOLO11n troop detector. I wrote tools to review bounding boxes and split the dataset by whole match, keeping frames from the same match together. The v2 detector reached <strong>0.632 mAP50</strong> and <strong>57.1% enemy troop recall</strong> on its validation split, giving me a baseline for improving enemy detection.</p>
-
-<h2>Open source</h2>
-<p><strong>Scrapy</strong></p>
-
-- [#8520](https://github.com/scrapy/scrapy/pull/8520) made `fetch` and `parse` accept URL schemes supported by configured download handlers.
-- [#8390](https://github.com/scrapy/scrapy/pull/8390) fixed sitemap parsing so only links marked `rel="alternate"` are followed as alternates.
-- [#8365](https://github.com/scrapy/scrapy/pull/8365) ensured spider contract hooks always run test cleanup after failures and added regression tests for pre- and post-hooks.
-
-<!-- OPEN_SOURCE:START -->
-
-
-
-<!-- OPEN_SOURCE:END -->
-
 <h2>💻 Tech Stack</h2>
 
 <p>
@@ -61,3 +33,29 @@
   <img alt="Vercel" src="https://img.shields.io/badge/Vercel-151515?style=flat-square&amp;logo=vercel&amp;logoColor=white">
   <img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-365373?style=flat-square">
 </p>
+
+<p><a href="https://www.linkedin.com/in/ethan-yiu-74668b315">LinkedIn</a> · <a href="https://devpost.com/ethan-cy-yiu">Devpost</a> · <a href="mailto:ethan.cy.yiu@gmail.com">ethan.cy.yiu@gmail.com</a></p>
+
+<h2>Projects</h2>
+
+<h3><a href="https://github.com/ethancyyiu/Synapse">Synapse</a></h3>
+<p>My team was a <strong>top-three finalist at HackPrinceton Fall ’26</strong> with Synapse. We tested whether two simulated fruit fly brains, each with roughly 6,900 neurons, could share useful advice through neural spikes. After a rule change and 48 rounds of adaptation, the learner averaged <strong>68 wins out of 72</strong> with the teacher disconnected, beating the strongest control in each run by <strong>24.9 wins on average across 15 runs</strong>.</p>
+
+<h3><a href="https://github.com/ethancyyiu/Job_trend_analyzer">Market Pulse</a></h3>
+<p>I built Market Pulse, a dashboard with <strong>20,000+ job postings</strong> and <strong>300+ unique visitors per month</strong>. Its Playwright pipeline updates twice a day so users can see which skills employers ask for and what they pay across Canadian tech internships and co-ops. I also built a job recommender that ranks openings based on your uploaded resume and job preferences.</p>
+
+<h3><a href="https://github.com/ethancyyiu/Clash-Royale-Agent">Clash Royale Agent</a></h3>
+<p>I built a computer vision pipeline that turns recorded matches into labeled data for training a YOLO11n troop detector. I wrote tools to review bounding boxes and split the dataset by whole match, keeping frames from the same match together. The v2 detector reached <strong>0.632 mAP50</strong> and <strong>57.1% enemy troop recall</strong> on its validation split, giving me a baseline for improving enemy detection.</p>
+
+<h2>Open source</h2>
+<p><strong>Scrapy</strong></p>
+
+- [#8520](https://github.com/scrapy/scrapy/pull/8520) made `fetch` and `parse` accept URL schemes supported by configured download handlers.
+- [#8390](https://github.com/scrapy/scrapy/pull/8390) fixed sitemap parsing so only links marked `rel="alternate"` are followed as alternates.
+- [#8365](https://github.com/scrapy/scrapy/pull/8365) ensured spider contract hooks always run test cleanup after failures and added regression tests for pre- and post-hooks.
+
+<!-- OPEN_SOURCE:START -->
+
+
+
+<!-- OPEN_SOURCE:END -->
