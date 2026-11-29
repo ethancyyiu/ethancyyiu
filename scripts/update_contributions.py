@@ -35,7 +35,7 @@ def query_github(owner):
         return json.load(response)
 
 
-def format_feed(payload, owner):
+def format_feed(payload, owner, featured_urls=()):
     if payload["incomplete_results"]:
         raise ValueError("GitHub returned incomplete results. The README was preserved.")
     pulls = {}
@@ -48,7 +48,7 @@ def format_feed(payload, owner):
         org, repo, number = match.groups()
         if item["user"]["login"].casefold() != owner.casefold():
             raise ValueError("Unexpected pull request author")
-        if org.casefold() == owner.casefold():
+        if org.casefold() == owner.casefold() or url in featured_urls:
             continue
         merged = datetime.fromisoformat(merged_at)
         label = html.escape(f"{org}/{repo}#{number}")
@@ -56,8 +56,8 @@ def format_feed(payload, owner):
         pulls[url] = (merged, f'<a href="{url}">{label}</a> · {title}')
     lines = [line for _, line in sorted(pulls.values(), reverse=True)[:LIMIT]]
     if not lines:
-        lines = ["No public merged pull requests to external repositories yet."]
-    return '<p>' + "<br>\n".join(lines) + "</p>"
+        return ""
+    return '<h3>Other recent merged PRs</h3>\n\n<p>' + "<br>\n".join(lines) + "</p>"
 
 
 def replace_feed(readme, feed):
@@ -78,7 +78,8 @@ def main():
     if not re.fullmatch(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})", args.owner):
         parser.error("invalid GitHub owner")
     readme = README.read_text(encoding="utf-8")
-    updated = replace_feed(readme, format_feed(query_github(args.owner), args.owner))
+    featured_urls = {match.group(0) for match in PR_URL.finditer(readme.split(START, 1)[0])}
+    updated = replace_feed(readme, format_feed(query_github(args.owner), args.owner, featured_urls))
     if updated != readme:
         if args.check:
             raise SystemExit("Contribution feed needs refreshing")

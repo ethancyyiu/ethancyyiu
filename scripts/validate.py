@@ -32,6 +32,7 @@ class ProfileChecks(unittest.TestCase):
         }
         payload = {"incomplete_results": False, "items": [item, item]}
         feed = format_feed(payload, "ethancyyiu")
+        self.assertEqual(format_feed(payload, "ethancyyiu", {item["html_url"]}), "")
         self.assertEqual(feed.count("scrapy/scrapy#8520"), 1)
         self.assertIn("A [link] &amp; &lt;tag&gt; &#64;mention", feed)
         readme = f"Intro\n{START}\nold\n{END}\nFooter\n"

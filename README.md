@@ -1,8 +1,8 @@
-<h1>Hi, I’m Ethan 👋</h1>
+<h1>Hi there 👋</h1>
 
-<p>I study at the University of Waterloo. I build data tools and run experiments with learning systems.</p>
+<p>I’m Ethan, a Data Science student at the University of Waterloo. I built Market Pulse because I wanted to see which skills actually show up in Canadian tech internships. Lately I’ve been training a model to spot troops in Clash Royale and testing whether simulated fruit fly brains can learn from each other.</p>
 
-<p><a href="https://www.linkedin.com/in/ethan-yiu-74668b315">LinkedIn</a> · <a href="mailto:ethan.cy.yiu@gmail.com">ethan.cy.yiu@gmail.com</a></p>
+<p><a href="https://www.linkedin.com/in/ethan-yiu-74668b315">LinkedIn</a> · <a href="https://devpost.com/ethan-cy-yiu">Devpost</a> · <a href="mailto:ethan.cy.yiu@gmail.com">ethan.cy.yiu@gmail.com</a></p>
 
 <h2>Projects</h2>
 
@@ -22,13 +22,9 @@
 - [#8390](https://github.com/scrapy/scrapy/pull/8390) fixed sitemap parsing so only links marked `rel="alternate"` are followed as alternates.
 - [#8365](https://github.com/scrapy/scrapy/pull/8365) ensured spider contract hooks always run test cleanup after failures and added regression tests for pre- and post-hooks.
 
-<h3>Recent merged PRs</h3>
-
 <!-- OPEN_SOURCE:START -->
 
-<p><a href="https://github.com/scrapy/scrapy/pull/8520">scrapy/scrapy#8520</a> · Allow configured URL schemes in commands<br>
-<a href="https://github.com/scrapy/scrapy/pull/8390">scrapy/scrapy#8390</a> · Only follow alternate sitemap links<br>
-<a href="https://github.com/scrapy/scrapy/pull/8365">scrapy/scrapy#8365</a> · Ensure contract hook tests stop after failures</p>
+
 
 <!-- OPEN_SOURCE:END -->
 
@@ -45,4 +41,23 @@
   <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5145B4?style=flat-square&amp;logo=opencv&amp;logoColor=white">
   <img alt="YOLO11" src="https://img.shields.io/badge/YOLO11-5324AA?style=flat-square&amp;logo=ultralytics&amp;logoColor=white">
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-244A8C?style=flat-square&amp;logo=githubactions&amp;logoColor=white">
+  <img alt="C" src="https://img.shields.io/badge/C-555555?style=flat-square&amp;logo=c&amp;logoColor=white">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-A83232?style=flat-square">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-46648E?style=flat-square">
+  <img alt="R" src="https://img.shields.io/badge/R-276DC3?style=flat-square&amp;logo=r&amp;logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-176F54?style=flat-square&amp;logo=supabase&amp;logoColor=white">
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-3C2963?style=flat-square&amp;logo=pandas&amp;logoColor=white">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-315D8B?style=flat-square&amp;logo=numpy&amp;logoColor=white">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-9C4B00?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white">
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-A64A00?style=flat-square&amp;logo=tensorflow&amp;logoColor=white">
+  <img alt="Keras" src="https://img.shields.io/badge/Keras-A9202A?style=flat-square&amp;logo=keras&amp;logoColor=white">
+  <img alt="Prophet" src="https://img.shields.io/badge/Prophet-38536F?style=flat-square">
+  <img alt="Recharts" src="https://img.shields.io/badge/Recharts-1D6B69?style=flat-square">
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=flat-square">
+  <img alt="Git" src="https://img.shields.io/badge/Git-A53523?style=flat-square&amp;logo=git&amp;logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-50542B?style=flat-square&amp;logo=linux&amp;logoColor=white">
+  <img alt="Render" src="https://img.shields.io/badge/Render-272534?style=flat-square&amp;logo=render&amp;logoColor=white">
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-151515?style=flat-square&amp;logo=vercel&amp;logoColor=white">
+  <img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-365373?style=flat-square">
 </p>
