@@ -34,8 +34,6 @@
   <img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-365373?style=flat-square">
 </p>
 
-<p><a href="https://www.linkedin.com/in/ethan-yiu-74668b315">LinkedIn</a> · <a href="https://devpost.com/ethan-cy-yiu">Devpost</a> · <a href="mailto:ethan.cy.yiu@gmail.com">ethan.cy.yiu@gmail.com</a></p>
-
 <h2>Projects</h2>
 
 <h3><a href="https://github.com/ethancyyiu/Synapse">Synapse</a></h3>
@@ -59,3 +57,7 @@
 
 
 <!-- OPEN_SOURCE:END -->
+
+<h2>Connect with me</h2>
+
+<p><a href="https://www.linkedin.com/in/ethan-yiu-74668b315">LinkedIn</a> · <a href="https://devpost.com/ethan-cy-yiu">Devpost</a> · <a href="mailto:ethan.cy.yiu@gmail.com">ethan.cy.yiu@gmail.com</a></p>
