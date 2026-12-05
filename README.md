@@ -1,4 +1,4 @@
-<h1>Hi there 👋</h1>
+<h1>Helloo I am Ethan</h1>
 
 <h2>💻 Tech Stack</h2>
 
